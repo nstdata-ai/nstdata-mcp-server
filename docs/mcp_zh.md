@@ -183,10 +183,15 @@ gemini mcp list
 
 只保留一份 Nstdata 配置：Gemini `settings.json` 中已有的 `mcpServers.nstdata` 会覆盖扩展。缺少 Key 时运行上方配置命令；连接失败时，查看 Gemini 诊断中的 Node／`npx` 可用性和 npm 下载访问情况，首次启动可能需要安装固定版本的包。
 
-在终端更新或卸载后重启 Gemini 会话：
+要更新扩展，请运行以下命令，然后重启 Gemini 会话。
 
 ```sh
 gemini extensions update nstdata
+```
+
+如需卸载扩展，单独运行以下命令。
+
+```sh
 gemini extensions uninstall nstdata
 ```
 

@@ -183,10 +183,15 @@ The extension list should include `nstdata`; the MCP list should show it as **Co
 
 Keep one Nstdata configuration: an existing `mcpServers.nstdata` in Gemini's `settings.json` overrides the extension. For a missing Key, run the configuration command above. If disconnected, inspect Gemini's diagnostics for Node/`npx` availability and npm download access; the first launch may need to install the pinned package.
 
-Update or uninstall from the terminal, then restart the Gemini session:
+To update the extension, run the following command and restart your Gemini session.
 
 ```sh
 gemini extensions update nstdata
+```
+
+To remove the extension, run the following command separately.
+
+```sh
 gemini extensions uninstall nstdata
 ```
 

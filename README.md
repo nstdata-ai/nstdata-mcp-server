@@ -80,6 +80,7 @@ View [Nstdata Crawl on Glama](https://glama.ai/mcp/connectors/io.nstdata/crawl).
 | Claude Code | Add the server in a terminal, then authorize through `/mcp`. |
 | Cursor | Install the [hosted Crawl plugin](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/plugins/nstdata-crawl/README.md) or use the remote JSON below. |
 | Google Antigravity | [Connect hosted Crawl and read your first page as Markdown](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/antigravity.md). |
+| Gemini CLI | [Install the local Crawl extension](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/mcp.md#gemini-cli-extension) and enter your Nstdata Crawl API key when prompted. |
 | Claude web / desktop | Add a custom remote connector with the endpoint above. |
 | Hermes Agent | [Connect the hosted server, authorize in your browser, and scrape your first page](#hermes-agent). |
 | Other clients | Add a Streamable HTTP connection with OAuth or an `X-API-Key` header. Configuration fields vary by client. |
@@ -181,6 +182,17 @@ Save the configuration, open Cursor’s MCP settings, and connect `nstdata`. Sig
 3. When the server shows **6 tools enabled**, open a new conversation and ask it to scrape a page as Markdown.
 
 [View the configuration, test prompt, and screenshots](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/antigravity.md).
+
+</details>
+
+<details>
+<summary><strong>Gemini CLI (local extension)</strong></summary>
+
+1. Have Gemini CLI 0.67.0 or later, Node.js 22 (22.18 or later in the 22.x series) or 24, and a Nstdata Crawl API key ready.
+2. In a terminal, run `gemini extensions install https://github.com/nstdata-ai/nstdata-mcp-server` and enter the key when prompted. The extension starts the MCP server locally using `npx`.
+3. Open a new Gemini CLI session and enter `/mcp`. Check that `nstdata` is connected and lists six Crawl tools.
+
+[See the full installation steps and how to change your key](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/mcp.md#gemini-cli-extension).
 
 </details>
 
@@ -347,7 +359,6 @@ The repository also provides **local stdio plugins**. Installing one does not co
 | Codex | [Local plugin and credential file](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/mcp.md#optional-codex-plugin) |
 | Cursor | [Local plugin and API-key form](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/mcp.md#optional-cursor-plugin) |
 | Claude Code | [Local CLI](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/mcp.md#claude-code-cli) · [Local plugin](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/mcp.md#optional-claude-code-plugin) |
-| Gemini CLI | [Extension](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/mcp.md#gemini-cli-extension) |
 | VS Code / GitHub Copilot | [Client configuration](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/mcp.md#vs-code-and-github-copilot) |
 | Cline, Windsurf, OpenCode and others | [Client guide](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/mcp.md) |
 

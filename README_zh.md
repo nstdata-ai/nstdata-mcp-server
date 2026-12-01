@@ -76,6 +76,7 @@ https://mcp.nstdata.io/crawl
 | Claude Code | 执行 `claude mcp add --transport http --scope user nstdata https://mcp.nstdata.io/crawl`，然后通过 `/mcp` 授权。 |
 | Cursor | 安装[托管 Crawl 插件](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/plugins/nstdata-crawl/README.md)，或使用下方远程 JSON 配置。 |
 | Google Antigravity | [接入托管 Crawl，在对话中抓取第一个网页并读取 Markdown](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/antigravity_zh.md)。 |
+| Gemini CLI | [安装本地 Crawl 扩展](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/mcp_zh.md#gemini-cli-扩展)，按提示填写 Nstdata Crawl API Key。 |
 | Claude 网页／桌面端 | 添加自定义远程连接器，填写上述地址。 |
 | Hermes Agent | [添加托管服务、通过浏览器授权并抓取第一个网页](#hermes-agent)。 |
 | 其他客户端 | 添加 Streamable HTTP 服务，使用 OAuth 或 X-API-Key；配置字段以客户端要求为准。 |
@@ -177,6 +178,17 @@ claude mcp add --transport http --scope user nstdata https://mcp.nstdata.io/craw
 3. 服务显示 **6 tools enabled** 后，新建对话，让它抓取一个网页并返回 Markdown。
 
 [查看完整配置、测试提示词和实测截图](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/antigravity_zh.md)。
+
+</details>
+
+<details>
+<summary><strong>Gemini CLI（本地扩展）</strong></summary>
+
+1. 准备 Gemini CLI 0.67.0 或更高版本、Node.js 22（22.18 或更高的 22.x）或 24，以及 Nstdata Crawl API Key。
+2. 在终端运行 `gemini extensions install https://github.com/nstdata-ai/nstdata-mcp-server`，按提示填写 Key。扩展通过本机的 `npx` 启动 MCP 服务。
+3. 新开 Gemini CLI 会话，输入 `/mcp`，检查 `nstdata` 是否已连接并列出 6 个 Crawl 工具。
+
+[查看完整安装步骤和更换 Key 的方法](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/mcp_zh.md#gemini-cli-扩展)。
 
 </details>
 
@@ -343,7 +355,6 @@ Windows 原生客户端不能直接启动 `npx` 时，将 command 改为 `cmd`�
 | Codex | [本地插件及凭据文件](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/mcp_zh.md#可选-codex-插件) |
 | Cursor | [本地插件及 Key 表单](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/mcp_zh.md#可选-cursor-插件) |
 | Claude Code | [本地 CLI](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/mcp_zh.md#claude-code-cli) · [本地插件](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/mcp_zh.md#可选-claude-code-插件) |
-| Gemini CLI | [扩展安装](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/mcp_zh.md#gemini-cli-扩展) |
 | VS Code／GitHub Copilot | [客户端配置](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/mcp_zh.md#vs-code-与-github-copilot) |
 | Cline、Windsurf、OpenCode 等 | [客户端指南](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/mcp_zh.md) |
 
