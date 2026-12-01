@@ -79,6 +79,7 @@ View [Nstdata Crawl on Glama](https://glama.ai/mcp/connectors/io.nstdata/crawl).
 | Codex CLI | Add the server in a terminal, then authorize. |
 | Claude Code | Add the server in a terminal, then authorize through `/mcp`. |
 | Cursor | Install the [hosted Crawl plugin](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/plugins/nstdata-crawl/README.md) or use the remote JSON below. |
+| Google Antigravity | [Connect hosted Crawl and read your first page as Markdown](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/antigravity.md). |
 | Claude web / desktop | Add a custom remote connector with the endpoint above. |
 | Hermes Agent | [Connect the hosted server, authorize in your browser, and scrape your first page](#hermes-agent). |
 | Other clients | Add a Streamable HTTP connection with OAuth or an `X-API-Key` header. Configuration fields vary by client. |
@@ -169,6 +170,17 @@ To install the hosted plugin, open **Add Marketplace → Import from GitHub** in
 ```
 
 Save the configuration, open Cursor’s MCP settings, and connect `nstdata`. Sign in to Nstdata if prompted, confirm the billing workspace, and select **Authorize and return**. Return to an Agent chat. Leave authentication headers empty for OAuth.
+
+</details>
+
+<details>
+<summary><strong>Google Antigravity</strong></summary>
+
+1. Open **Customizations → Installed → MCP Servers** and copy the config file path. In that file, add `nstdata-crawl` under `mcpServers` with `serverUrl` set to `https://mcp.nstdata.io/crawl`.
+2. Click **Authenticate**, select your Nstdata billing workspace in the browser, and choose **Authorize and return**. Paste the one-time code into Antigravity and click **Submit**.
+3. When the server shows **6 tools enabled**, open a new conversation and ask it to scrape a page as Markdown.
+
+[View the configuration, test prompt, and screenshots](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/antigravity.md).
 
 </details>
 

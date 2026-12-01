@@ -75,6 +75,7 @@ https://mcp.nstdata.io/crawl
 | Codex CLI | 执行 `codex mcp add nstdata --url https://mcp.nstdata.io/crawl`，然后授权。 |
 | Claude Code | 执行 `claude mcp add --transport http --scope user nstdata https://mcp.nstdata.io/crawl`，然后通过 `/mcp` 授权。 |
 | Cursor | 安装[托管 Crawl 插件](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/plugins/nstdata-crawl/README.md)，或使用下方远程 JSON 配置。 |
+| Google Antigravity | [接入托管 Crawl，在对话中抓取第一个网页并读取 Markdown](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/antigravity_zh.md)。 |
 | Claude 网页／桌面端 | 添加自定义远程连接器，填写上述地址。 |
 | Hermes Agent | [添加托管服务、通过浏览器授权并抓取第一个网页](#hermes-agent)。 |
 | 其他客户端 | 添加 Streamable HTTP 服务，使用 OAuth 或 X-API-Key；配置字段以客户端要求为准。 |
@@ -165,6 +166,17 @@ claude mcp add --transport http --scope user nstdata https://mcp.nstdata.io/craw
 ```
 
 保存后进入 Cursor 的 MCP 设置，找到 `nstdata` 并发起连接。在浏览器中按提示登录 Nstdata，确认计费工作区，点击 **Authorize and return**。返回 Agent 对话。OAuth 配置中的认证请求头留空。
+
+</details>
+
+<details>
+<summary><strong>Google Antigravity</strong></summary>
+
+1. 打开 **Customizations → Installed → MCP Servers**，复制配置文件路径。在该文件的 `mcpServers` 下添加 `nstdata-crawl`，将 `serverUrl` 设为 `https://mcp.nstdata.io/crawl`。
+2. 点击 **Authenticate**，在浏览器中选择 Nstdata 计费工作区并点击 **Authorize and return**。将一次性授权码粘贴回 Antigravity，点击 **Submit**。
+3. 服务显示 **6 tools enabled** 后，新建对话，让它抓取一个网页并返回 Markdown。
+
+[查看完整配置、测试提示词和实测截图](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/antigravity_zh.md)。
 
 </details>
 
