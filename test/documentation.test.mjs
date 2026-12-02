@@ -9,7 +9,7 @@ const version = JSON.parse(fs.readFileSync(new URL('../package.json', import.met
 
 const documents = ['README.md', 'README_zh.md', 'CONTRIBUTING.md', 'CHANGELOG.md', 'SECURITY.md',
     'docs/mcp.md', 'docs/mcp_zh.md', 'docs/proxy.md', 'docs/proxy_zh.md', 'docs/remote.md', 'docs/remote_zh.md',
-    'plugins/nstdata/README.md', 'plugins/nstdata/README_zh.md', 'plugins/nstdata-crawl/README.md'];
+    '.antigravity-plugin/README.md', 'plugins/nstdata/README.md', 'plugins/nstdata/README_zh.md', 'plugins/nstdata-crawl/README.md'];
 
 test('the standalone plugin includes its own installation guide and MIT license', () => {
     const directory = new URL('../plugins/nstdata/', import.meta.url);
@@ -48,6 +48,15 @@ test('Cursor marketplace resolves its own plugin and credential configuration', 
     }
     assert.deepEqual(plugin.variables.properties.NSTDATA_MODULES.enum, ['crawl', 'proxy', 'crawl,proxy']);
     assert.equal(plugin.variables.properties.NSTDATA_MODULES.default, 'crawl');
+});
+
+test('Antigravity loads the hosted Crawl service with client-managed OAuth', () => {
+    const root = new URL('../', import.meta.url);
+    const manifest = JSON.parse(fs.readFileSync(new URL('.antigravity-plugin/plugin.json', root), 'utf8'));
+    assert.equal(manifest.name, 'nstdata-crawl');
+    assert.ok(fs.statSync(new URL(manifest.logo, root)).isFile());
+    const config = JSON.parse(fs.readFileSync(new URL('mcp_config.json', root), 'utf8'));
+    assert.deepEqual(config, { mcpServers: { crawl: { serverUrl: 'https://mcp.nstdata.io/crawl' } } });
 });
 
 test('hosted Cursor plugin resolves to the Crawl OAuth endpoint', () => {

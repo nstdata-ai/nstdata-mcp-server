@@ -1,0 +1,16 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "nstdata-crawl",
+  "displayName": "Nstdata Crawl",
+  "version": "1.0.0",
+  "description": "Read webpages as Markdown, collect pages from a site, and retrieve the results in your conversation using Nstdata's hosted Crawl service.",
+  "author": { "name": "Nstdata", "url": "https://www.nstdata.io/" },
+  "repository": "https://github.com/nstdata-ai/nstdata-mcp-server",
+  "homepage": "https://www.nstdata.io/",
+  "license": "MIT",
+  "logo": "docs/assets/nstdata.svg",
+  "suggestedPrompts": [
+    "Use Nstdata Crawl to read https://example.com/ once as Markdown. Follow any content reference and show the page title and text.",
+    "Ask me for a documentation URL, then use Nstdata Crawl to read the page and summarize it with a source link."
+  ]
+}

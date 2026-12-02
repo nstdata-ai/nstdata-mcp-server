@@ -79,7 +79,7 @@ View [Nstdata Crawl on Glama](https://glama.ai/mcp/connectors/io.nstdata/crawl).
 | Codex CLI | Add the server in a terminal, then authorize. |
 | Claude Code | Add the server in a terminal, then authorize through `/mcp`. |
 | Cursor | Install the [hosted Crawl plugin](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/plugins/nstdata-crawl/README.md) or use the remote JSON below. |
-| Google Antigravity | [Connect hosted Crawl and read your first page as Markdown](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/antigravity.md). |
+| Google Antigravity | Install the [hosted Crawl plugin](https://github.com/nstdata-ai/nstdata-mcp-server/tree/main/.antigravity-plugin) or [connect hosted Crawl and read your first page as Markdown](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/antigravity.md). |
 | Gemini CLI | [Install the local Crawl extension](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/mcp.md#gemini-cli-extension) and enter your Nstdata Crawl API key when prompted. |
 | Claude web / desktop | Add a custom remote connector with the endpoint above. |
 | Hermes Agent | [Connect the hosted server, authorize in your browser, and scrape your first page](#hermes-agent). |
@@ -176,6 +176,14 @@ Save the configuration, open Cursor’s MCP settings, and connect `nstdata`. Sig
 
 <details>
 <summary><strong>Google Antigravity</strong></summary>
+
+**Install the hosted Crawl plugin**
+
+1. Clone this repository with `git clone https://github.com/nstdata-ai/nstdata-mcp-server.git`. From the parent directory, run `agy plugin install ./nstdata-mcp-server` and restart Antigravity.
+2. Open **Customizations → Installed → Nstdata Crawl → Accounts**. Next to **crawl**, click **Sign in**. On Nstdata, confirm the billing workspace and click **Authorize and return**. Paste the one-time code from the Google callback page into the plugin and click **Submit**.
+3. In a new conversation, ask: “Use the Nstdata Crawl plugin to read https://example.com/ once as Markdown. Follow the returned reference and show the original title and body.” Expect **Example Domain** followed by the page text.
+
+**Manual connection**
 
 1. Open **Customizations → Installed → MCP Servers** and copy the config file path. In that file, add `nstdata-crawl` under `mcpServers` with `serverUrl` set to `https://mcp.nstdata.io/crawl`.
 2. Click **Authenticate**, select your Nstdata billing workspace in the browser, and choose **Authorize and return**. Paste the one-time code into Antigravity and click **Submit**.

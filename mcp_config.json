@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "crawl": {
+      "serverUrl": "https://mcp.nstdata.io/crawl"
+    }
+  }
+}
