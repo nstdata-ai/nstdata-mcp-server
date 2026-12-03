@@ -79,6 +79,7 @@ https://mcp.nstdata.io/crawl
 | Gemini CLI | [安装本地 Crawl 扩展](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/mcp_zh.md#gemini-cli-扩展)，按提示填写 Nstdata Crawl API Key。 |
 | Claude 网页／桌面端 | 添加自定义远程连接器，填写上述地址。 |
 | Hermes Agent | [添加托管服务、通过浏览器授权并抓取第一个网页](#hermes-agent)。 |
+| OpenClaw | [配置托管 Crawl、完成账号授权，并在终端对话中尝试抓取 Markdown](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/openclaw_zh.md)。 |
 | 其他客户端 | 添加 Streamable HTTP 服务，使用 OAuth 或 X-API-Key；配置字段以客户端要求为准。 |
 
 终端命令在系统终端执行；JSON／TOML 写入配置文件；抓取请求发送到 Agent 对话框。同一会话选择一个 Nstdata Crawl 连接，避免工具重复。
@@ -146,6 +147,15 @@ claude mcp add --transport http --scope user nstdata https://mcp.nstdata.io/craw
    > 用 nstdata-crawl 抓取 https://example.org/ ，只提交一次。返回页面标题、来源网址和 Markdown 正文。若任务在处理，查询已有任务；若返回 markdownRef，继续读取，直到正文完整。失败时说明停在哪一步。
 
    成功时应能看到 **Example Domain** 和网页正文。若授权过期，运行 `hermes mcp login nstdata-crawl` 完成授权，再用已有任务 ID 或正文引用继续。
+
+</details>
+
+<details>
+<summary><strong>OpenClaw</strong></summary>
+
+1. 按照[OpenClaw 接入教程](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/openclaw_zh.md)，在 Gateway 使用的配置中添加托管服务。
+2. 运行 `openclaw mcp login nstdata-crawl`，在浏览器中授权 Nstdata 工作区。回到终端运行 `openclaw mcp status --verbose`，确认显示 `oauth authorized`。
+3. 运行 `openclaw tui` 打开终端对话框，发送教程中的 Markdown 抓取提示词。
 
 </details>
 

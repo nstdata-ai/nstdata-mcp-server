@@ -83,6 +83,7 @@ View [Nstdata Crawl on Glama](https://glama.ai/mcp/connectors/io.nstdata/crawl).
 | Gemini CLI | [Install the local Crawl extension](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/mcp.md#gemini-cli-extension) and enter your Nstdata Crawl API key when prompted. |
 | Claude web / desktop | Add a custom remote connector with the endpoint above. |
 | Hermes Agent | [Connect the hosted server, authorize in your browser, and scrape your first page](#hermes-agent). |
+| OpenClaw | [Set up hosted Crawl, authorize your workspace, and try a Markdown request from terminal chat](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/openclaw.md). |
 | Other clients | Add a Streamable HTTP connection with OAuth or an `X-API-Key` header. Configuration fields vary by client. |
 
 Commands run in a terminal. JSON and TOML belong in configuration files. Natural-language requests go in the agent conversation. Choose one Nstdata Crawl connection for the session to avoid duplicate tools.
@@ -150,6 +151,15 @@ The terminal command adds the server; it does not by itself complete authorizati
    > Use nstdata-crawl to scrape https://example.org/ once. Return the page title, source URL, and Markdown body. If the task is pending, check the existing task. If you receive a markdownRef, read it through to the end. Report which step failed if you hit an error.
 
    A successful result includes **Example Domain** and the page text. If authorization expires, run `hermes mcp login nstdata-crawl` and resume from the task ID or content reference you already have.
+
+</details>
+
+<details>
+<summary><strong>OpenClaw</strong></summary>
+
+1. Follow the [OpenClaw setup guide](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/openclaw.md) to add the hosted server to your gateway profile.
+2. Run `openclaw mcp login nstdata-crawl` and authorize your Nstdata workspace in the browser. Check `openclaw mcp status --verbose` for `oauth authorized`.
+3. Run `openclaw tui` and send the Markdown request from the guide in chat.
 
 </details>
 
