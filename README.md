@@ -88,6 +88,7 @@ View [Nstdata Crawl on Glama](https://glama.ai/mcp/connectors/io.nstdata/crawl).
 
 Commands run in a terminal. JSON and TOML belong in configuration files. Natural-language requests go in the agent conversation. Choose one Nstdata Crawl connection for the session to avoid duplicate tools.
 
+<a name="codex"></a>
 <details>
 <summary><strong>Codex desktop</strong></summary>
 
@@ -119,6 +120,7 @@ Use `/mcp` inside Codex CLI to inspect the connection. Codex desktop and CLI sha
 
 </details>
 
+<a name="claude-code"></a>
 <details>
 <summary><strong>Claude Code</strong></summary>
 
@@ -154,6 +156,7 @@ The terminal command adds the server; it does not by itself complete authorizati
 
 </details>
 
+<a name="openclaw"></a>
 <details>
 <summary><strong>OpenClaw</strong></summary>
 
@@ -163,6 +166,7 @@ The terminal command adds the server; it does not by itself complete authorizati
 
 </details>
 
+<a name="cursor"></a>
 <details>
 <summary><strong>Cursor</strong></summary>
 
@@ -184,6 +188,7 @@ Save the configuration, open Cursor’s MCP settings, and connect `nstdata`. Sig
 
 </details>
 
+<a name="google-antigravity"></a>
 <details>
 <summary><strong>Google Antigravity</strong></summary>
 
@@ -203,6 +208,7 @@ Save the configuration, open Cursor’s MCP settings, and connect `nstdata`. Sig
 
 </details>
 
+<a name="gemini-cli"></a>
 <details>
 <summary><strong>Gemini CLI (local extension)</strong></summary>
 
