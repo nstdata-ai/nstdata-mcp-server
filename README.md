@@ -237,6 +237,12 @@ Confirm that six `nstdata_crawl_*` tools are available, then send this in your a
 
 A successful first run retrieves the page body, not just its title or description. One scrape may require several follow-up tool calls to query or read results.
 
+**Pages that load content with JavaScript.** Ask your agent to enable JS rendering on the initial `nstdata_crawl_scrape` call. For example:
+
+> Use Nstdata Crawl to read https://quotes.toscrape.com/js/ as Markdown. Enable JavaScript rendering with `options.jsRender.waitFor` set to `5000` milliseconds. Submit once, read the result, and return the first quote and its author.
+
+Check for the expected content. A completed task can contain a cookie notice or a verification page.
+
 ## Connect with an API key
 
 Hosted MCP also supports direct API-key authentication through `X-API-Key`. It uses the **same MCP endpoint** and does not require browser OAuth. Choose one authentication method per connection.

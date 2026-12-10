@@ -227,6 +227,12 @@ claude mcp add --transport http --scope user nstdata https://mcp.nstdata.io/craw
 
 首次成功应取得网页正文，而不只是标题或描述。一次抓取可能包含多次后续查询和正文读取调用。
 
+**需要 JavaScript 渲染的网页**。如果正文在网页加载后才出现，请让 Agent 在首次调用 `nstdata_crawl_scrape` 时开启 JS 渲染。可以直接发送：
+
+> 用 Nstdata Crawl 读取 https://quotes.toscrape.com/js/ 并返回 Markdown。开启 JS 渲染，把 `options.jsRender.waitFor` 设为 `5000` 毫秒。只提交一次，读取结果后告诉我第一条引文及其作者。
+
+请核对正文是否包含所需内容。已完成的任务也可能只返回 Cookie 提示或验证页面。
+
 ## 使用 API Key 直接连接
 
 托管 MCP 同时支持通过 `X-API-Key` 请求头直接认证，使用**同一个 MCP 地址**，无需浏览器 OAuth。每条连接选择一种认证方式。
