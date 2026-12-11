@@ -80,7 +80,7 @@ View [Nstdata Crawl on Glama](https://glama.ai/mcp/connectors/io.nstdata/crawl).
 | Claude Code | Add the server in a terminal, then authorize through `/mcp`. |
 | Cursor | Install the [hosted Crawl plugin](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/plugins/nstdata-crawl/README.md) or use the remote JSON below. |
 | VS Code / GitHub Copilot | [Install the VSIX, authorize your Nstdata account, and read Markdown in a default Copilot chat](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/vscode-crawl.md#github-copilot) |
-| Cline (VS Code) | [Add the account connection to Cline and fetch a webpage in Act mode](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/vscode-crawl.md#cline) |
+| Cline | [Add the account connection to Cline and fetch a webpage in Act mode](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/vscode-crawl.md#cline) |
 | Google Antigravity | Install the [hosted Crawl plugin](https://github.com/nstdata-ai/nstdata-mcp-server/tree/main/.antigravity-plugin) or [connect hosted Crawl and read your first page as Markdown](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/antigravity.md). |
 | Gemini CLI | [Install the local Crawl extension](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/mcp.md#gemini-cli-extension) and enter your Nstdata Crawl API key when prompted. |
 | Claude web / desktop | Add a custom remote connector with the endpoint above. |
