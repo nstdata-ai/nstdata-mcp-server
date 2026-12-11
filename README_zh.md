@@ -75,6 +75,8 @@ https://mcp.nstdata.io/crawl
 | Codex CLI | 执行 `codex mcp add nstdata --url https://mcp.nstdata.io/crawl`，然后授权。 |
 | Claude Code | 执行 `claude mcp add --transport http --scope user nstdata https://mcp.nstdata.io/crawl`，然后通过 `/mcp` 授权。 |
 | Cursor | 安装[托管 Crawl 插件](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/plugins/nstdata-crawl/README.md)，或使用下方远程 JSON 配置。 |
+| VS Code／GitHub Copilot | [安装 VSIX，通过 Nstdata 账号授权，在默认 Copilot 对话里抓取网页并读取 Markdown](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/vscode-crawl_zh.md#github-copilot) |
+| Cline（VS Code） | [添加账号连接，在 Cline 的 Act 对话里抓取网页并读取正文](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/vscode-crawl_zh.md#cline) |
 | Google Antigravity | 安装[托管 Crawl 插件](https://github.com/nstdata-ai/nstdata-mcp-server/tree/main/.antigravity-plugin)，或[手动接入托管 Crawl，在对话中抓取第一个网页并读取 Markdown](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/antigravity_zh.md)。 |
 | Gemini CLI | [安装本地 Crawl 扩展](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/mcp_zh.md#gemini-cli-扩展)，按提示填写 Nstdata Crawl API Key。 |
 | Claude 网页／桌面端 | 添加自定义远程连接器，填写上述地址。 |

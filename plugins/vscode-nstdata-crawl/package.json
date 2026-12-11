@@ -1,0 +1,24 @@
+{
+  "name": "nstdata-crawl",
+  "displayName": "Nstdata Crawl",
+  "description": "Use the hosted Nstdata Crawl tools in VS Code with account sign-in.",
+  "publisher": "nstdata-ai",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": "https://github.com/nstdata-ai/nstdata-mcp-server",
+  "engines": { "vscode": "^1.102.0" },
+  "extensionKind": ["ui"],
+  "categories": ["AI"],
+  "main": "./extension.cjs",
+  "contributes": {
+    "mcpServerDefinitionProviders": [
+      { "id": "nstdata.crawl", "label": "Nstdata Crawl" }
+    ],
+    "commands": [
+      { "command": "nstdata.copyClineConfig", "title": "Nstdata Crawl: Copy Cline MCP Configuration" }
+    ]
+  },
+  "dependencies": {
+    "mcp-remote": "0.18.1"
+  }
+}
