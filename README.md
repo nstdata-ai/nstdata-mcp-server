@@ -86,6 +86,8 @@ View [Nstdata Crawl on Glama](https://glama.ai/mcp/connectors/io.nstdata/crawl).
 | Claude web / desktop | Add a custom remote connector with the endpoint above. |
 | Hermes Agent | [Connect the hosted server, authorize in your browser, and scrape your first page](#hermes-agent). |
 | OpenClaw | [Set up hosted Crawl, authorize your workspace, and try a Markdown request from terminal chat](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/openclaw.md). |
+| Muse | [Connect hosted Crawl](#muse) · [Find product ideas in freelance briefs](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/muse-product-research_zh.md) (Chinese) |
+| Grok Bot | [Connect hosted Crawl](#grok-bot) · [Track competitor changes and draft alerts](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/grok-bot-competitor-watch_zh.md) (Chinese) |
 | Other clients | Add a Streamable HTTP connection with OAuth or an `X-API-Key` header. Configuration fields vary by client. |
 
 Commands run in a terminal. JSON and TOML belong in configuration files. Natural-language requests go in the agent conversation. Choose one Nstdata Crawl connection for the session to avoid duplicate tools.
@@ -165,6 +167,30 @@ The terminal command adds the server; it does not by itself complete authorizati
 1. Follow the [OpenClaw setup guide](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/openclaw.md) to add the hosted server to your gateway profile.
 2. Run `openclaw mcp login nstdata-crawl` and authorize your Nstdata workspace in the browser. Check `openclaw mcp status --verbose` for `oauth authorized`.
 3. Run `openclaw tui` and send the Markdown request from the guide in chat.
+
+</details>
+
+<a name="muse"></a>
+<details>
+<summary><strong>Muse</strong></summary>
+
+1. In a Muse client that supports [custom connectors](https://www.meta.com/en-gb/help/superintelligence/1687253048996149/), ask “Add a remote MCP connector named Nstdata Crawl using Streamable HTTP at `https://mcp.nstdata.io/crawl` and use OAuth if available.”
+2. If the Nstdata authorization page opens, sign in, check the billing workspace, and select **Authorize and return**. If the connector requires `X-API-Key`, enter your Crawl API key only in a secure credential field. Keep it out of chat.
+3. Check that `nstdata_crawl_scrape` is available. Ask “Use Nstdata Crawl to scrape https://example.org/ once. If needed, check the task and read the referenced content. Return the title and Markdown.” Look for **Example Domain** and the page text.
+
+**Workflow guide in Chinese** · [Use Muse to find product ideas in freelance briefs](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/muse-product-research_zh.md)
+
+</details>
+
+<a name="grok-bot"></a>
+<details>
+<summary><strong>Grok Bot</strong></summary>
+
+1. In the Grok Bot desktop app, open [Connect apps → Add a custom connector](https://docs.grok.com/grok-bot/computer-and-apps). Name it `Nstdata Crawl` and choose **Remote HTTPS**.
+2. Set **Server URL** to `https://mcp.nstdata.io/crawl` and save. If prompted, sign in to Nstdata in your browser, check the billing workspace, and select **Authorize and return**.
+3. Check that `nstdata_crawl_scrape` is available. Ask “Use Nstdata Crawl to scrape https://example.org/ once. If needed, check the task and read the referenced content. Return the title and Markdown.” Look for **Example Domain** and the page text.
+
+**Workflow guide in Chinese** · [Use Grok Bot to track competitor changes and draft alerts](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/grok-bot-competitor-watch_zh.md)
 
 </details>
 
