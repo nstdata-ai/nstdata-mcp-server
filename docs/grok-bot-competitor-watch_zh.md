@@ -144,4 +144,4 @@ url, task_id, observed_at, status。时间用带时区的实际观测时间。
 
 *实测范围 · Nstdata 云 MCP 已抓取五个公开定价页。开头的六轮变化是固定测试数据。Grok Bot 客户端授权、后台定时执行和 100 家规模未做端到端实测。*
 
-[返回 Grok Bot 接入说明](../README_zh.md#grok-bot)
+[返回 Grok Bot 接入说明](grok-bot_zh.md)

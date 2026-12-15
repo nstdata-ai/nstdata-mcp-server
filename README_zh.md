@@ -82,8 +82,8 @@ https://mcp.nstdata.io/crawl
 | Claude 网页／桌面端 | 添加自定义远程连接器，填写上述地址。 |
 | Hermes Agent | [添加托管服务、通过浏览器授权并抓取第一个网页](#hermes-agent)。 |
 | OpenClaw | [配置托管 Crawl、完成账号授权，并在终端对话中尝试抓取 Markdown](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/openclaw_zh.md)。 |
-| Muse | [接入托管 Crawl](#muse) · [实战：从外包订单发现产品需求](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/muse-product-research_zh.md) |
-| Grok Bot | [接入托管 Crawl](#grok-bot) · [实战：跟踪竞品变化并生成提醒](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/grok-bot-competitor-watch_zh.md) |
+| Muse | [接入托管 Crawl](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/muse_zh.md) · [实战：从外包订单发现产品需求](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/muse-product-research_zh.md) |
+| Grok Bot | [接入托管 Crawl](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/grok-bot_zh.md) · [实战：跟踪竞品变化并生成提醒](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/grok-bot-competitor-watch_zh.md) |
 | 其他客户端 | 添加 Streamable HTTP 服务，使用 OAuth 或 X-API-Key；配置字段以客户端要求为准。 |
 
 终端命令在系统终端执行；JSON／TOML 写入配置文件；抓取请求发送到 Agent 对话框。同一会话选择一个 Nstdata Crawl 连接，避免工具重复。
@@ -160,30 +160,6 @@ claude mcp add --transport http --scope user nstdata https://mcp.nstdata.io/craw
 1. 按照[OpenClaw 接入教程](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/openclaw_zh.md)，在 Gateway 使用的配置中添加托管服务。
 2. 运行 `openclaw mcp login nstdata-crawl`，在浏览器中授权 Nstdata 工作区。回到终端运行 `openclaw mcp status --verbose`，确认显示 `oauth authorized`。
 3. 运行 `openclaw tui` 打开终端对话框，发送教程中的 Markdown 抓取提示词。
-
-</details>
-
-<a name="muse"></a>
-<details>
-<summary><strong>Muse</strong></summary>
-
-1. 在支持[自定义连接器](https://www.meta.com/en-gb/help/superintelligence/1687253048996149/)的 Muse 客户端，新开对话，发送“请添加名为 Nstdata Crawl 的远程 MCP 连接器，使用 Streamable HTTP，优先用 OAuth，地址为 `https://mcp.nstdata.io/crawl` ”。
-2. 如果出现 Nstdata 授权页，登录并确认计费工作区，点击 **Authorize and return**。如果连接器要求 `X-API-Key`，只在安全凭据栏填写 Crawl API Key。不要把密钥粘贴到对话里。
-3. 确认连接器提供 `nstdata_crawl_scrape` 后，在对话里发送“用 Nstdata Crawl 抓取 https://example.org/ ，只提交一次，必要时查询任务并读完正文引用，返回标题和 Markdown。”核对标题 **Example Domain** 和正文。
-
-**实战案例** · [还在为做什么产品发愁？让 Muse 去互联网寻找那些没人解决的需求](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/muse-product-research_zh.md)
-
-</details>
-
-<a name="grok-bot"></a>
-<details>
-<summary><strong>Grok Bot</strong></summary>
-
-1. 在 Grok Bot 桌面端打开 [Connect apps → Add a custom connector](https://docs.grok.com/grok-bot/computer-and-apps)，名称填 `Nstdata Crawl`，选择 **Remote HTTPS**。
-2. 在 **Server URL** 填入 `https://mcp.nstdata.io/crawl` 并保存。如果提示授权，在浏览器登录 Nstdata，确认计费工作区，点击 **Authorize and return**。
-3. 确认连接器提供 `nstdata_crawl_scrape` 后，在对话里发送“用 Nstdata Crawl 抓取 https://example.org/ ，只提交一次，必要时查询任务并读完正文引用，返回标题和 Markdown。”核对标题 **Example Domain** 和正文。
-
-**实战案例** · [想让 Grok Bot 每周替我盯住 100 家竞品，我挖到了一个宝藏工具](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/grok-bot-competitor-watch_zh.md)
 
 </details>
 

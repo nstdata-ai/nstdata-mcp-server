@@ -175,4 +175,4 @@ R02 | 早餐 | 早餐好吃
 
 *核对记录 · 2026 年 12 月 15 日。三份 Freelancer 项目与一篇 Appbot 文档均通过 Nstdata 云 MCP 独立读取，目标 HTTP 均为 200。原始项目与产品文档见文中的链接。未联系项目方，未验证订阅意愿，未在 Muse 客户端完成整套实测。*
 
-[返回 Muse 接入说明](../README_zh.md#muse)
+[返回 Muse 接入说明](muse_zh.md)
