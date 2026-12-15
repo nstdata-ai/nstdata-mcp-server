@@ -1,5 +1,7 @@
 # 想让 Grok Bot 每周替我盯住 100 家竞品，我挖到了一个宝藏工具
 
+[English](grok-bot-competitor-watch.md) · **简体中文**
+
 如果竞争对手把免费额度翻了一倍，值得半夜把产品经理叫醒吗？
 
 先别急。假设你做的是邮件服务，最受独立开发者欢迎的一句话是「两天就能给 500 位内测用户发完登录链接」。
@@ -70,7 +72,7 @@ Grok Bot 可以搜索网页。做周报时，我还想让同事点开某个数�
 https://mcp.nstdata.io/crawl
 ```
 
-保存后如果出现账号授权提示，在 Nstdata 页面登录并核对计费工作区，点击 **Authorize and return**。回到对话，先请 Bot 列出这个连接器的抓取、任务查询和正文读取工具。没有发现工具时先核对[官方连接器设置](https://docs.grok.com/grok-bot/computer-and-apps)和 [Nstdata 接入说明](https://github.com/nstdata-ai/nstdata-mcp-server#readme)。密钥不需要贴进对话。
+保存后如果出现账号授权提示，在 Nstdata 页面登录并核对计费工作区，点击 **Authorize and return**。回到对话，先请 Bot 列出这个连接器的抓取、任务查询和正文读取工具。没有发现工具时先核对[官方连接器设置](https://docs.grok.com/grok-bot/computer-and-apps)和 [Nstdata 接入说明](grok-bot_zh.md)。密钥不需要贴进对话。
 
 ### 2. 先盯三家，建立第一份基准
 

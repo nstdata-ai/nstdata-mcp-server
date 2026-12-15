@@ -1,5 +1,7 @@
 # 还在为做什么产品发愁？让 Muse 去互联网寻找那些没人解决的需求
 
+[English](muse-product-research.md) · **简体中文**
+
 有人开价 **200 美元**，找人帮他整理酒店评论。
 
 如果你会写 Python，点开这条[外包需求](https://www.freelancer.com/projects/python/tripadvisor-hotel-review-scraper-sample)，可能会先算一笔账。五天交付，每家酒店至少 500 条，投标前还得免费交 50 条样本。接不接？
@@ -85,7 +87,7 @@
 
 实际入口取决于客户端。出现账号授权页时，在浏览器登录 Nstdata，核对计费工作区，点击 **Authorize and return**。如果 Muse 给你一张要求填写 API Key 的连接卡，先核对目标是 `mcp.nstdata.io`，再把自己的 Crawl API Key 填进安全凭据栏。只有普通聊天输入框时请停下。回到 Muse，检查工具列表里有没有 `nstdata_crawl_scrape`、`nstdata_crawl_scrape_result`、`nstdata_crawl_read_result`。不要把密钥粘进对话。
 
-如果找不到入口，查看 [Meta 的连接器说明](https://www.meta.com/en-gb/help/superintelligence/1687253048996149/) 和 [Nstdata 的托管 MCP 接入说明](https://github.com/nstdata-ai/nstdata-mcp-server#readme)。如果当前客户端无法添加远程 MCP，可以直接跑第四步的离线样本。
+如果找不到入口，查看 [Meta 的连接器说明](https://www.meta.com/en-gb/help/superintelligence/1687253048996149/) 和 [Nstdata 的托管 MCP 接入说明](muse_zh.md)。如果当前客户端无法添加远程 MCP，可以直接跑第四步的离线样本。
 
 ### 第二步　先让 Muse 自己找订单
 

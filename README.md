@@ -86,8 +86,8 @@ View [Nstdata Crawl on Glama](https://glama.ai/mcp/connectors/io.nstdata/crawl).
 | Claude web / desktop | Add a custom remote connector with the endpoint above. |
 | Hermes Agent | [Connect the hosted server, authorize in your browser, and scrape your first page](#hermes-agent). |
 | OpenClaw | [Set up hosted Crawl, authorize your workspace, and try a Markdown request from terminal chat](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/openclaw.md). |
-| Muse | [Connect hosted Crawl](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/muse.md) · [Find product ideas in freelance briefs](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/muse-product-research_zh.md) (Chinese) |
-| Grok Bot | [Connect hosted Crawl](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/grok-bot.md) · [Track competitor changes and draft alerts](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/grok-bot-competitor-watch_zh.md) (Chinese) |
+| Muse | [Connect hosted Crawl](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/muse.md) · [Find product ideas in freelance briefs](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/muse-product-research.md) |
+| Grok Bot | [Connect hosted Crawl](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/grok-bot.md) · [Track competitor changes and draft alerts](https://github.com/nstdata-ai/nstdata-mcp-server/blob/main/docs/grok-bot-competitor-watch.md) |
 | Other clients | Add a Streamable HTTP connection with OAuth or an `X-API-Key` header. Configuration fields vary by client. |
 
 Commands run in a terminal. JSON and TOML belong in configuration files. Natural-language requests go in the agent conversation. Choose one Nstdata Crawl connection for the session to avoid duplicate tools.

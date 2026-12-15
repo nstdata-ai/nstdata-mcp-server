@@ -30,6 +30,6 @@ Return the title, source URL, and Markdown body. If anything fails, tell me whic
 
 Check the tool history for `nstdata_crawl_scrape` and look for **Example Domain** and the page body in the answer. If you only get an asynchronous task ID, use `nstdata_crawl_scrape_result` to check it. For a Markdown reference, use `nstdata_crawl_read_result` to retrieve the text without submitting another scrape.
 
-## Workflow guide in Chinese
+## Workflow guide
 
-[Use Grok Bot to track competitor changes and draft alerts](grok-bot-competitor-watch_zh.md)
+[Use Grok Bot to track competitor changes and draft alerts](grok-bot-competitor-watch.md)
