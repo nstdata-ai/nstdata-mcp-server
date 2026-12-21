@@ -450,6 +450,20 @@ http://DEMOCHANNEL001-residential_lite-country_AU-r_10m-s_demo01:DEMO_PASSWORD@g
 - **比较页面：**“读取这两个产品 URL，比较页面公布的功能；未取得的信息请标明。”
 - **收集少量文档：**“抓取这个文档站点，设置 maxPages=2。查询原任务并读取页面后总结，报告失败页面。”
 
+## 需要登录的网站
+
+如果目标网站需要登录才能访问，建议采用以下两种方式。
+
+### 方式一：Cloud Browser（推荐）
+
+使用 [Nstdata Cloud Browser](https://docs.nstdata.io/zh-CN/docs/cloud-browser) 登录目标网站，通过 Playwright 或 Puppeteer 在同一个浏览器会话中继续抓取，无需手动复制 Cookie。
+
+### 方式二：Crawl SDK + Cookie
+
+如果已有授权的登录 Cookie，可以通过 [Nstdata Crawl SDK](https://docs.nstdata.io/zh-CN/docs/crawl) 的 `cookies` 参数携带登录状态进行抓取。
+
+> ⚠️ 为保障账号安全，请勿直接将登录 Cookie、账号密码等敏感信息发送给 AI。
+
 ## 常见问题
 
 | 现象 | 处理方式 |

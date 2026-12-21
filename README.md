@@ -460,6 +460,20 @@ Tools do not automatically retry, poll, or read references. The agent can make f
 - **Compare pages:** “Read these two product URLs and compare their published features. Mark information missing from the retrieved pages.”
 - **Read a small site:** “Crawl this documentation URL with `maxPages=2`. Query the existing crawl and retrieve the pages before summarizing. Report any failed pages.”
 
+## Sites that require sign-in
+
+If a website requires you to sign in, choose one of these two approaches.
+
+### Option 1. Cloud Browser (recommended)
+
+Sign in to the website using [Nstdata Cloud Browser](https://docs.nstdata.io/docs/cloud-browser). Connect Playwright or Puppeteer to the same browser session to scrape the page without manually copying cookies.
+
+### Option 2. Crawl SDK + cookies
+
+If you already have login cookies you are authorized to use, pass them in the `cookies` parameter of the [Nstdata Crawl SDK](https://docs.nstdata.io/docs/crawl) to scrape the page with your existing session.
+
+> ⚠️ To protect your account, keep login cookies, passwords and other sensitive information out of AI chats.
+
 ## Troubleshooting
 
 | Symptom | What to check |
